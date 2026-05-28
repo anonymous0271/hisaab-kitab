@@ -1,0 +1,22 @@
+{
+  "name": "hisaab-kitab",
+  "version": "1.0.0",
+  "description": "Voice-based expense and udhaar tracker for everyday users",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "keywords": ["expense", "tracker", "voice", "udhaar"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5",
+    "better-sqlite3": "^9.0.0",
+    "body-parser": "^1.20.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  }
+}
